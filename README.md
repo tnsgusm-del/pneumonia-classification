@@ -1,10 +1,10 @@
-# 🫁 흉부 X-ray 폐렴 분류 AI
+# 흉부 X-ray 폐렴 분류 AI
 
 > **Macro F1-Score 0.958 달성** | 총 53회 실험 | Swin-Transformer & EfficientNet 앙상블 동률
 
 ---
 
-## 📌 프로젝트 개요
+## 프로젝트 개요
 
 흉부 X-ray 이미지를 분석하여 폐렴(Pneumonia) 여부를 이진 분류하는 딥러닝 모델을 개발했습니다.  
 물리치료사로서 쌓아온 임상 도메인 지식을 바탕으로 모델의 예측 결과를 의학적으로 검증하였습니다.
@@ -19,7 +19,7 @@
 
 ---
 
-## 🛠 사용 기술
+## 사용 기술
 
 ```
 Python | PyTorch | EfficientNet-B4 | EfficientNet-B3 | Swin-Transformer-Base
@@ -28,7 +28,7 @@ Grad-CAM | OneCycleLR | Focal Loss | AdamW
 
 ---
 
-## 🔍 핵심 전략
+## 핵심 전략
 
 ### 1. 사전학습 모델 (Transfer Learning)
 - ImageNet 사전학습 EfficientNet 계열 활용
@@ -47,7 +47,7 @@ Grad-CAM | OneCycleLR | Focal Loss | AdamW
 
 ---
 
-## 📊 실험 결과
+## 실험 결과
 
 | 실험 | 모델 | F1-Score | 비고 |
 |------|------|----------|------|
@@ -59,7 +59,7 @@ Grad-CAM | OneCycleLR | Focal Loss | AdamW
 
 ---
 
-## 🧠 Grad-CAM 시각화
+## Grad-CAM 시각화
 
 EfficientNet-B4의 마지막 Conv 블록에 Grad-CAM을 적용하여  
 모델이 **방사선 전문의가 주목하는 폐 병변 영역**과 동일한 영역에 집중함을 임상적으로 검증했습니다.
@@ -72,7 +72,7 @@ EfficientNet-B4의 마지막 Conv 블록에 Grad-CAM을 적용하여
 
 ---
 
-## 💡 주요 인사이트
+## 주요 인사이트
 
 - **단순함의 역설**: CLAHE, EMA, LLRD, Mixup 등 추가 기법 모두 원본보다 낮아짐
 - **전체 데이터 활용**: Validation 분리 없이 전체 학습 데이터 사용이 핵심
@@ -80,7 +80,7 @@ EfficientNet-B4의 마지막 Conv 블록에 Grad-CAM을 적용하여
 
 ---
 
-## 📁 파일 구성
+## 파일 구성
 
 ```
 📁 pneumonia-classification
@@ -91,6 +91,6 @@ EfficientNet-B4의 마지막 Conv 블록에 Grad-CAM을 적용하여
 
 ---
 
-## 👤 작성자
+## 작성자
 
 **권순현** | 오즈코딩스쿨 의료 AI 헬스케어 | 2026
